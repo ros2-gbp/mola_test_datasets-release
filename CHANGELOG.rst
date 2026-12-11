@@ -2,6 +2,19 @@
 Changelog for package mola_test_datasets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.7.0 (2026-12-11)
+------------------
+* New loop_closures/ set of LiDAR registration cases, with a README of the case format: 55 from the VBR dataset (CC BY-SA 4.0), 12 from Husky A200 runs (CC BY 3.0) (`#4 <https://github.com/MOLAorg/mola_test_datasets/issues/4>`_), and 37 from KITTI odometry (CC BY-NC-SA 3.0) (`#5 <https://github.com/MOLAorg/mola_test_datasets/issues/5>`_)
+* package.xml: declare the KITTI loop-closure license; drop the pep257 linter
+* Contributors: Jose Luis Blanco-Claraco
+
+0.6.1 (2026-11-10)
+------------------
+* husky_benches: store bag QoS policies as integers so Humble can play it
+  Humble's rosbag2 fails to parse string-valued QoS policies ("bad conversion").
+  Newer distros accept both formats. Message data is unchanged.
+* Contributors: Jose Luis Blanco-Claraco
+
 0.6.0 (2026-11-01)
 ------------------
 * New husky_benches dataset: Husky A200 Ouster fragment with map and ground truth, for initial localization tests
